@@ -1,0 +1,26 @@
+#main-title {
+  max-width: max-content;
+  margin-inline: auto;
+  text-align: center;
+}
+
+form {
+  text-align: center;
+  border: solid black 2px;
+}
+label {
+  display: block;
+}
+
+input {
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  border: solid black 2px;
+}
+
+h2 {
+  text-align: center;
+}
